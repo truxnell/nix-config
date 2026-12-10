@@ -154,7 +154,7 @@ in
       };
 
       immich-redis = {
-        image = "registry.hub.docker.com/library/redis:8.2-alpine@sha256:5e9ef054b1f251c142f0a53df4e3dba564aa7add60039bade65cf7e53cb8faa0";
+        image = "registry.hub.docker.com/library/redis:8.2-alpine@sha256:949b65ae063b8ba9d0c869e732a3722a474dcda11718d4affaeb7a325b83a3d7";
         extraOptions = [
           "--health-cmd=redis-cli ping || exit 1"
           "--health-interval=10s"
