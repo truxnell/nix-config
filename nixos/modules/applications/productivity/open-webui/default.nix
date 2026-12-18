@@ -9,7 +9,7 @@ let
   app = "open-webui";
   category = "services";
   description = "front end for LLM and stable-diffusion";
-  image = "ghcr.io/open-webui/open-webui:latest@sha256:b238714030eb583760e1d0f33c62ca13d7a3b82c16bbb8e050c4b06cb7c2ed3b";
+  image = "ghcr.io/open-webui/open-webui:latest@sha256:f9984c5ea8605e8035323c50342928f0ce2638c248484e4c483fb4946f0a90d9";
   user = "kah"; # string
   group = "kah"; # string
   port = 11111; # int
