@@ -10,7 +10,7 @@ let
   app = "recyclarr";
   category = "services";
   description = "TRaSH guides sync";
-  image = "ghcr.io/recyclarr/recyclarr:7.5.2@sha256:2550848d43a453f2c6adf3582f2198ac719f76670691d76de0819053103ef2fb";
+  image = "ghcr.io/recyclarr/recyclarr:9.2.0@sha256:943f593c32a28ef808a29e376adee475ec3fd17bfa85289285e3c5c18a4a1d9b";
   user = "kah"; # string
   group = "kah"; # string #int
   appFolder = "/var/lib/${app}";
