@@ -7,7 +7,7 @@ with lib;
 let
   app = "factorio";
   instance = "freight-forwarding";
-  image = "factoriotools/factorio:stable@sha256:edf9f40a4b5fbd549a577448ad4fc9f44a0b0c01087bfd090a327ab9e8b08384";
+  image = "factoriotools/factorio:stable@sha256:0c4bba99edee394dd026fa1518f56a2496c3048b23b7b5885d7b9858a5104c7c";
   user = "845"; # string
   group = "845"; # string
   port = 34203; # int
