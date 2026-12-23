@@ -9,7 +9,7 @@ let
   app = "maloja";
   category = "containers";
   description = "Music scrobbler";
-  image = "docker.io/krateng/maloja:3.2.4@sha256:4ecea26058d2ca5168a8d53820279942d28f0606664cea6425f42371d5d88f95";
+  image = "docker.io/krateng/maloja:3.2.13@sha256:98a1f0cb0aa21dea8eef92302cace537b88e6e07118db84afd5c51ec5abf7442";
   user = "kah"; # string
   group = "kah"; # string
   port = 42010; # int
